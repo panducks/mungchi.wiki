@@ -1,7 +1,3 @@
-- [Auth](#auth)
-  - [Sign in with IDP](#sign-in-with-idp)
-  - [Sign in with cookie](#sign-in-with-cookie)
-
 # Auth
 
 ## Sign in with IDP
